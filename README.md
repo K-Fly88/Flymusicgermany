@@ -12,3 +12,9 @@ Die Website-Dateien liegen in diesem Ordner. Das vollständige Original-Logo ist
 Für GitHub Pages die Dateien direkt ins Hauptverzeichnis des Repositorys legen, nicht in einen zusätzlichen Unterordner.
 
 Kontaktformular: öffnet das lokale E-Mail-Programm und adressiert die Nachricht an info@flymusicgermany.de. Der Nutzer muss dort selbst auf Senden klicken; es ist kein serverseitiger Mailversand eingerichtet.
+
+Safari-Korrektur: Das Logo selbst hat keine CSS-Filter-, Transform- oder Opacity-Animation mehr. Die Lichtwirkung liegt ausschließlich auf separaten Hintergrundebenen, um weiße Compositing-Flächen auf iOS zu vermeiden.
+
+## Datenschutz / technische Annahmen
+Die Datenschutzhinweise beschreiben den derzeitigen Stand dieser ZIP: GitHub Pages als Website-Hosting, STRATO für Domain/E-Mail, keine Analytics- oder Marketing-Tracker und lokal verfügbare Systemschriften. Die Kontaktseite öffnet derzeit weiterhin das lokale E-Mail-Programm; sie sendet noch keine Formulardaten direkt vom Webserver.
+Vor dem Livegang müssen insbesondere die rechtliche Betreiberbezeichnung/Rechtsform sowie die tatsächliche Hosting-Konfiguration geprüft werden. Wird die Website von GitHub Pages auf STRATO-Webhosting umgestellt oder ein serverseitiges Kontaktformular eingerichtet, muss die Datenschutzerklärung entsprechend angepasst werden.
