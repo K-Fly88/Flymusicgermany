@@ -152,3 +152,71 @@ main,header,footer{position:relative;z-index:1}
     background:linear-gradient(180deg,rgba(5,4,6,.34),rgba(5,4,6,.62) 52%,rgba(5,4,6,.91));
   }
 }
+
+/* STARTSEITE – sichtbare Navigation und kompakter Seitenaufbau */
+.home-page.site-shell {
+  min-height:100svh;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+}
+.home-page .home-hero {
+  flex:0 0 auto;
+}
+.home-page .home-menu {
+  position:relative;
+  z-index:4;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:clamp(10px,2.4vw,28px);
+  width:100%;
+  padding:clamp(22px,4vw,42px) 18px clamp(28px,5vw,54px);
+  background:linear-gradient(180deg,rgba(8,7,9,.72),rgba(8,7,9,.96));
+}
+.home-page .home-menu a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:clamp(112px,17vw,190px);
+  min-height:48px;
+  padding:12px 20px;
+  border:1px solid rgba(218,190,166,.48);
+  border-radius:2px;
+  background:linear-gradient(135deg,rgba(255,255,255,.055),rgba(255,255,255,.012));
+  color:#f5eee8;
+  text-decoration:none;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font-size:clamp(.68rem,1.3vw,.82rem);
+  text-align:center;
+  transition:background .3s ease,border-color .3s ease,box-shadow .3s ease,transform .3s ease;
+}
+.home-page .home-menu a:hover,
+.home-page .home-menu a:focus-visible {
+  border-color:rgba(227,43,43,.9);
+  background:rgba(160,20,25,.22);
+  box-shadow:0 0 22px rgba(227,43,43,.22);
+  transform:translateY(-2px);
+  outline:none;
+}
+.home-page .home-menu a[aria-current="page"] {
+  border-color:rgba(227,43,43,.7);
+}
+.home-page .site-footer {
+  margin-top:0;
+  flex:0 0 auto;
+  padding:22px 6vw 30px;
+}
+@media(max-width:600px) {
+  .home-page .home-menu {
+    gap:10px;
+    padding:22px 14px 28px;
+  }
+  .home-page .home-menu a {
+    flex:1 1 100%;
+    max-width:320px;
+    min-height:46px;
+  }
+}

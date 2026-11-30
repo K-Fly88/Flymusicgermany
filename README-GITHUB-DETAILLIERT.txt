@@ -90,3 +90,14 @@ HINWEISE
   info@flymusicgermany.de zugestellt werden.
 - Rechtliche Texte sollten anhand der tatsächlichen Datenverarbeitung und des
   Hosting-Vertrags geprüft werden.
+
+
+KORREKTUR STARTSEITE (NEUE VERSION)
+-----------------------------------
+Auf der Startseite sind jetzt zusätzlich zum Bildmotiv drei sichtbare, echte
+Navigationslinks unterhalb des Logos vorhanden: Home, Unsere Leistungen und Kontakt.
+Sie führen direkt zu index.html, leistungen.html und kontakt.html.
+Der Footer wird nicht mehr mit margin-top:auto an das Ende eines künstlich
+aufgefüllten leeren Bereichs gedrückt. Dadurch sollte die große schwarze Leerfläche
+auf Mobilgeräten verschwinden. Bitte alle Dateien aus dieser ZIP erneut hochladen,
+nicht nur index.html, damit CSS und HTML zusammenpassen.
