@@ -45,3 +45,4 @@ info@flymusicgermany.de. Für direkten Versand ohne Öffnen eines Mailprogramms 
 serverseitiger Formular-Dienst oder eine passende STRATO-Mailserver-Integration erforderlich.
 
 Hinweis: Diese ZIP-Datei lädt nicht selbst zu GitHub hoch und ändert die Live-Website nicht automatisch.
+\nHINTERGRUND-UPDATE\n------------------\nDie Startseite verwendet das Bühnenlicht-Foto jetzt als echtes img-Element innerhalb\nder Bühne statt ausschließlich als CSS-Hintergrund. Das verbessert die Darstellung\nin Safari auf iPhone. Die Leistungsseite nutzt ein neu generiertes Bühnenmotiv mit\ wenigen Personen vor der Bühne. Die Texte und Navigation wurden nicht verändert.\n
