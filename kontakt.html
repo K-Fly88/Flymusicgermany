@@ -1,4 +1,62 @@
-<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Kontakt zu Flymusic."><title>Kontakt – Flymusic</title><link rel="stylesheet" href="styles.css"></head><body><div class="site-shell"><header class="page-header"><a class="wordmark" href="index.html">FLYMUSIC</a><nav class="page-nav" aria-label="Hauptnavigation"><a href="index.html">Home</a><a href="leistungen.html">Unsere Leistungen</a><a href="kontakt.html">Kontakt</a></nav></header>
-<main class="page-main contact-layout"><section><p class="eyebrow">Kontakt</p><h1 class="page-title">Lass uns<br>zusammenarbeiten.</h1><p class="lead">Du planst ein Konzert, Festival oder eine Tournee? Wir freuen uns auf deine Anfrage.</p></section>
-<form class="contact-form" action="#" method="post" onsubmit="event.preventDefault(); alert('Das Kontaktformular ist noch nicht mit einer E-Mail-Adresse oder einem Versanddienst verbunden. Bitte kontaktiere Flymusic später direkt.');">
-<label>Name *<input name="name" autocomplete="name" required></label><label>E-Mail-Adresse *<input type="email" name="email" autocomplete="email" required></label><label>Betreff<select name="subject"><option>Booking-Anfrage</option><option>Konzertplanung</option><option>Festivalplanung</option><option>Tourneeplanung</option><option>Sonstiges</option></select></label><label>Deine Nachricht *<textarea name="message" rows="6" required></textarea></label><button type="submit">Anfrage vorbereiten&nbsp; →</button><p class="form-note">Das Formular ist noch nicht mit einem Versanddienst verbunden. Vor Veröffentlichung muss eine gültige Kontaktmöglichkeit eingerichtet und die Datenschutzerklärung entsprechend ergänzt werden.</p></form></main><footer class="site-footer"><div class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer></div></body></html>
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kontakt zu Flymusic Booking.">
+  <title>Kontakt – Flymusic</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="site-shell">
+  <header class="page-header">
+    <a class="wordmark" href="index.html">FLYMUSIC</a>
+    <nav class="page-nav" aria-label="Hauptnavigation">
+      <a href="index.html">Home</a>
+      <a href="leistungen.html">Unsere Leistungen</a>
+      <a href="kontakt.html" aria-current="page">Kontakt</a>
+    </nav>
+  </header>
+  <main class="page-main contact-layout">
+    <section>
+      <p class="eyebrow">Kontakt</p>
+      <h1 class="page-title">Lass uns<br>zusammenarbeiten.</h1>
+      <p class="lead">Du planst ein Konzert, Festival oder eine Tournee? Wir freuen uns auf deine Anfrage.</p>
+      <p style="margin-top:30px;color:#c7c3bb">Schreib uns direkt:</p>
+      <p><a href="mailto:info@flymusicgermany.de" style="color:var(--gold);font-size:1.05rem">info@flymusicgermany.de</a></p>
+    </section>
+    <form class="contact-form" id="contact-form">
+      <label>Name *<input name="name" autocomplete="name" required></label>
+      <label>E-Mail-Adresse *<input type="email" name="email" autocomplete="email" required></label>
+      <label>Betreff
+        <select name="subject">
+          <option>Booking-Anfrage</option>
+          <option>Konzertplanung</option>
+          <option>Festivalplanung</option>
+          <option>Tourneeplanung</option>
+          <option>Sonstiges</option>
+        </select>
+      </label>
+      <label>Deine Nachricht *<textarea name="message" rows="6" required></textarea></label>
+      <button type="submit">E-Mail vorbereiten&nbsp; →</button>
+      <p class="form-note">Beim Absenden öffnet sich dein E-Mail-Programm mit deiner ausgefüllten Anfrage an info@flymusicgermany.de. Bitte sende die E-Mail dort noch ab.</p>
+    </form>
+  </main>
+  <footer class="site-footer"><div class="legal-links"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div></footer>
+</div>
+<script>
+document.getElementById('contact-form').addEventListener('submit', function(event) {
+  event.preventDefault();
+  if (!this.reportValidity()) return;
+  const data = new FormData(this);
+  const subject = encodeURIComponent('Flymusic Website – ' + data.get('subject'));
+  const body = encodeURIComponent(
+    'Name: ' + data.get('name') + '\\n' +
+    'E-Mail: ' + data.get('email') + '\\n\\n' +
+    'Nachricht:\\n' + data.get('message')
+  );
+  window.location.href = 'mailto:info@flymusicgermany.de?subject=' + subject + '&body=' + body;
+});
+</script>
+</body>
+</html>
