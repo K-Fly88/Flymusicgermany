@@ -138,3 +138,110 @@
     background-repeat:no-repeat;
   }
 }
+
+
+/* ===== FINAL FEINSCHLIFF: EIN DURCHGEHENDER BUEHNENHINTERGRUND ===== */
+
+/* Home: very subtle movement in the stage lighting, with slightly lower brightness. */
+.stage-backdrop img {
+  opacity: .88;
+  animation: flymusic-stage-drift 32s ease-in-out infinite alternate;
+  will-change: transform, filter;
+}
+.home-hero:after {
+  background:
+    radial-gradient(ellipse at 50% 43%,rgba(226,120,79,.10),transparent 42%),
+    linear-gradient(90deg,rgba(0,0,0,.36),transparent 30%,transparent 70%,rgba(0,0,0,.36)),
+    linear-gradient(rgba(0,0,0,.08),rgba(0,0,0,.08));
+}
+@keyframes flymusic-stage-drift {
+  0% { transform:translate3d(-.35%,0,0) scale(1.025); filter:brightness(.96); }
+  100% { transform:translate3d(.35%,-.25%,0) scale(1.045); filter:brightness(1.02); }
+}
+@-webkit-keyframes flymusic-stage-drift {
+  0% { -webkit-transform:translate3d(-.35%,0,0) scale(1.025); }
+  100% { -webkit-transform:translate3d(.35%,-.25%,0) scale(1.045); }
+}
+
+/* Homepage navigation buttons: translucent red, square corners and a restrained glow on hover/tap. */
+.home-nav a {
+  border:1px solid rgba(220,48,54,.0);
+  border-radius:2px;
+  padding:13px 18px;
+  background:rgba(110,12,18,0);
+  transition:background .35s ease,border-color .35s ease,box-shadow .35s ease,color .35s ease,transform .35s ease;
+}
+.home-nav a:after { display:none; }
+.home-nav a:hover,
+.home-nav a:focus-visible,
+.home-nav a:active {
+  color:#fff;
+  background:rgba(150,18,27,.42);
+  border-color:rgba(238,75,78,.78);
+  box-shadow:0 0 12px rgba(220,38,48,.26),inset 0 0 14px rgba(220,38,48,.12);
+  text-shadow:0 0 10px rgba(255,100,100,.32);
+  transform:translateY(-1px);
+}
+
+/* One continuous background belongs to the entire services main, not to separate sections.
+   This prevents a visible image change between the intro and the service cards. */
+.services-main {
+  background:#070708 url("audience-background.jpg") center center / cover no-repeat;
+}
+.services-main::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background:linear-gradient(180deg,rgba(5,5,7,.58),rgba(5,5,7,.48) 46%,rgba(5,5,7,.66));
+}
+.services-main > section {
+  position:relative;
+  z-index:1;
+  background:transparent !important;
+}
+.services-hero {
+  background:transparent !important;
+}
+.services-hero:before { display:none; }
+.services-vignette,
+.offer-shade { display:none; }
+.offer-section {
+  background:transparent !important;
+}
+.service-card {
+  background:rgba(7,7,10,.58);
+  border-color:rgba(255,255,255,.19);
+}
+.service-number {
+  color:rgba(245,238,233,.62);
+}
+
+/* Mobile: use one portrait background for the full page, never a second image below. */
+@media (max-width:760px) {
+  .services-main {
+    background-image:url("audience-background-mobile.jpg");
+    background-position:center center;
+    background-size:cover;
+    background-repeat:no-repeat;
+  }
+  .services-main::before {
+    background:linear-gradient(180deg,rgba(5,5,7,.56),rgba(5,5,7,.52) 48%,rgba(5,5,7,.68));
+  }
+  .services-hero,
+  .offer-section {
+    background:transparent !important;
+  }
+  .home-nav a {
+    padding:12px 14px;
+  }
+  .stage-backdrop img {
+    opacity:.86;
+    animation-duration:38s;
+    -webkit-animation:flymusic-stage-drift 38s ease-in-out infinite alternate;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .stage-backdrop img { animation:none !important; -webkit-animation:none !important; }
+}

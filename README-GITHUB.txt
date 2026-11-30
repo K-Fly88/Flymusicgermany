@@ -40,3 +40,12 @@ WICHTIG ZUR ORDNERSTRUKTUR:
 index.html, styles.css, script.js und die JPG-/PNG-Bilder müssen direkt zusammen im Repository-Hauptverzeichnis liegen. Nicht in einem zusätzlichen Unterordner ablegen.
 
 Wenn die neuen mobilen JPG-Dateien nicht mit hochgeladen werden, kann Safari die mobilen Bühnenbilder nicht anzeigen.
+
+
+LETZTER DESIGN-FEINSCHLIFF:
+- Die drei kleinen Sonderzeichen in den Leistungs-Kaestchen wurden entfernt.
+- Die Leistungsseite nutzt jetzt EIN durchgehendes Hintergrundbild fuer die gesamte Seite. Der untere Leistungsbereich hat kein eigenes zweites Foto mehr.
+- Auf Mobilgeraeten wird fuer die gesamte Leistungsseite ein einziges Hochformat-Buehnenbild verwendet.
+- Auf der Startseite bewegen sich die Buehnenlichter sehr langsam und dezent; das Bild ist etwas dunkler.
+- Die Startseiten-Buttons erhalten beim Darueberfahren/Antippen einen transparent-roten, leicht leuchtenden Zustand.
+- Bitte weiterhin alle Dateien inklusive audience-background-mobile.jpg und stage-lights-mobile.jpg hochladen.
