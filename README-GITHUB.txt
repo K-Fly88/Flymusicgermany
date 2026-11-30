@@ -1,50 +1,45 @@
-FLYMUSIC BOOKING – NEUAUFBAU DER WEBSITE
-========================================
+FLYMUSIC – NEUES DESIGNPAKET
+================================
 
-Dies ist ein eigenständiger Neuaufbau nach den eingesendeten Designvorlagen.
-Die Vorlagen selbst werden NICHT als Website-Hintergrund oder fertiger Screenshot benutzt.
-Die Startseite wird aus HTML/CSS aufgebaut: echte Navigation, originales Logo,
-CSS-Lichtschein und langsam bewegte Lichtbahn. Die Leistungsseite nutzt ein separates
-Konzert-/Bühnenfoto als Hintergrundebene; die Texte und drei Leistungsbereiche liegen
-als echte HTML-Elemente darüber.
+WICHTIG: Alle Website-Dateien liegen direkt im ZIP-Hauptordner.
+Es gibt KEINEN separaten assets-Ordner. Die beiden Hintergrundbilder sind
+direkt in styles.css eingebettet, damit GitHub Pages keine Bildpfade aus
+einem zusätzlichen Ordner auflösen muss.
 
-DATEIEN (ALLE DIREKT IM ROOT)
------------------------------
-index.html       Startseite
-leistungen.html  Unsere Leistungen mit vollständigem Vorstellungstext und drei Punkten
-kontakt.html     Kontaktseite mit mailto-Formular
-impressum.html   Impressum
-datenschutz.html Datenschutzerklärung (Entwurf auf Basis der bekannten Funktionen)
-styles.css       Gesamtes Design, responsive Layout und Lichtanimationen
-script.js        sanfte Einblendanimationen
+Dateien:
+- index.html
+- leistungen.html
+- kontakt.html
+- impressum.html
+- datenschutz.html
+- styles.css
+- script.js
 
-BILDER UND ASSETS
------------------
-Es gibt KEINEN separaten assets-Ordner.
-Das originale Flymusic-Logo und das Bühnenfoto sind direkt in den HTML-/CSS-Dateien
-eingebettet. Deshalb kann GitHub keine Bilddateien verlieren, wenn nur die sechs
-Website-Dateien plus script.js hochgeladen werden.
+Designänderungen:
+- Startseite: eigenständiger Bühnenlicht-Hintergrund OHNE Publikum.
+- Das Original-Logo bleibt als separates, unverändertes Bild im HTML eingebettet.
+- Home / Unsere Leistungen / Kontakt stehen direkt unter dem Logo.
+- Aktiver bzw. angeklickter Navigationspunkt erhält einen roten Glow.
+- Langsame, dezente Lichtbewegung im Hintergrund.
+- Unsere Leistungen: Konzertpublikum als Hintergrund; Texte und drei Leistungs-Karten liegen darüber.
+- Texte bleiben echte HTML-Texte und sind damit lesbar, responsiv und änderbar.
+- Kontakt: Kontaktmöglichkeit über info@flymusicgermany.de.
 
-WICHTIG ZUM KONTAKTFORMULAR
----------------------------
-Das Formular öffnet beim Absenden das lokale E-Mail-Programm mit einer vorbereiteten
-Nachricht an info@flymusicgermany.de. Es versendet nicht still im Hintergrund.
-Das ist die einfache Zwischenlösung, bis ein serverseitiger Mailversand eingerichtet ist.
+UPLOAD AUF GITHUB PAGES:
+1. ZIP auf dem Computer herunterladen und vollständig entpacken.
+2. Den GitHub-Repository-Ordner öffnen.
+3. Die sieben oben genannten Dateien direkt im Hauptverzeichnis des Repositorys ersetzen.
+4. Nicht in einen zusätzlichen Unterordner hochladen.
+5. Alte Version vorher lokal sichern.
+6. Alle sieben Dateien gemeinsam committen.
+7. Nach dem Commit 2–5 Minuten warten und die Website neu laden.
+8. Falls die alte Version erscheint: Browser-Cache umgehen (Mac: Cmd+Shift+R; Windows: Strg+F5).
 
-UPLOAD AUF GITHUB
------------------
-1. ZIP entpacken.
-2. Im entpackten Ordner alle sieben Dateien markieren.
-3. Im GitHub-Repository auf Add file > Upload files gehen.
-4. Alle sieben Dateien gemeinsam hochladen; sie müssen direkt neben dem bisherigen
-   index.html im obersten Repository-Verzeichnis liegen.
-5. Änderungen committen.
-6. Nach dem GitHub-Pages-Build die Domain neu laden. Bei alten Darstellungen Cache
-   umgehen (Desktop: Cmd+Shift+R / Strg+F5; iPhone: Seite neu laden).
-
-BITTE BEACHTEN
---------------
-Diese ZIP-Datei veröffentlicht nichts automatisch. Sie ersetzt die Website erst,
-wenn die Dateien im richtigen GitHub-Repository hochgeladen und committet wurden.
-Impressum und Datenschutz sind anhand der bisher mitgeteilten Daten vorbereitet,
-aber keine Rechtsberatung und keine Garantie rechtlicher Vollständigkeit.
+BITTE BEACHTEN:
+- Ein ZIP selbst wird nicht von GitHub Pages entpackt oder veröffentlicht.
+- Nur die sieben Website-Dateien hochladen; diese README ist nur eine Anleitung.
+- Das Kontaktformular verwendet derzeit mailto und öffnet das E-Mail-Programm.
+  Ein Formular, das ohne externen Dienst direkt serverseitig an STRATO zustellt,
+  benötigt eine serverseitige Komponente (z. B. PHP auf STRATO-Webhosting).
+- Datenschutz/Impressum bitte vor Livegang rechtlich auf tatsächliche Hosting-
+  und Kontaktprozesse prüfen lassen.
