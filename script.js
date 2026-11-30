@@ -17,3 +17,13 @@ document.documentElement.classList.add('js-ready');
   }, { threshold: 0.12 });
   items.forEach(item => observer.observe(item));
 })();
+
+
+// Give touch users a visible red press state on the homepage navigation.
+document.querySelectorAll('.home-nav a').forEach((link) => {
+  const clear = () => link.classList.remove('is-pressed');
+  link.addEventListener('pointerdown', () => link.classList.add('is-pressed'), {passive:true});
+  link.addEventListener('pointerup', clear, {passive:true});
+  link.addEventListener('pointercancel', clear, {passive:true});
+  link.addEventListener('pointerleave', clear, {passive:true});
+});

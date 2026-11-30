@@ -245,3 +245,129 @@
 @media (prefers-reduced-motion:reduce) {
   .stage-backdrop img { animation:none !important; -webkit-animation:none !important; }
 }
+
+
+/* ===== FINAL iOS SAFARI + INTERACTION CORRECTIONS ===== */
+
+/* Home stage lighting: clearly perceptible but slow horizontal pan.
+   Animate the image itself with both prefixed and standard properties for iOS Safari. */
+.stage-backdrop {
+  position:absolute;
+  inset:0;
+  overflow:hidden;
+  transform:translateZ(0);
+  -webkit-transform:translateZ(0);
+}
+.stage-backdrop img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 42%;
+  opacity:.84;
+  transform:translate3d(-1.8%,0,0) scale(1.09);
+  -webkit-transform:translate3d(-1.8%,0,0) scale(1.09);
+  animation:flymusic-lights-pan 24s ease-in-out infinite alternate;
+  -webkit-animation:flymusic-lights-pan 24s ease-in-out infinite alternate;
+  will-change:transform,-webkit-transform;
+}
+@keyframes flymusic-lights-pan {
+  0% { transform:translate3d(-1.8%,0,0) scale(1.09); filter:brightness(.91); }
+  100% { transform:translate3d(1.8%,0,0) scale(1.09); filter:brightness(.98); }
+}
+@-webkit-keyframes flymusic-lights-pan {
+  0% { -webkit-transform:translate3d(-1.8%,0,0) scale(1.09); }
+  100% { -webkit-transform:translate3d(1.8%,0,0) scale(1.09); }
+}
+
+/* Navigation links become translucent red rectangles on hover, keyboard focus and touch. */
+.home-nav a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:12px 19px !important;
+  border:1px solid rgba(230,55,62,0);
+  border-radius:2px !important;
+  background:rgba(150,15,24,0);
+  transition:background .22s ease,border-color .22s ease,box-shadow .22s ease;
+  -webkit-tap-highlight-color:rgba(220,35,45,.22);
+}
+.home-nav a::after { display:none !important; }
+.home-nav a:hover,
+.home-nav a:focus,
+.home-nav a:focus-visible,
+.home-nav a:active,
+.home-nav a.is-pressed {
+  background:rgba(174,24,34,.40) !important;
+  border-color:rgba(238,76,82,.82) !important;
+  box-shadow:0 0 17px rgba(220,35,45,.30),inset 0 0 18px rgba(220,35,45,.15);
+  color:#fff !important;
+  text-shadow:0 0 10px rgba(255,120,120,.34);
+}
+
+/* One image for the complete services page, not one image per section.
+   The mobile variant is a single tall image sized to the full page area. */
+.services-main {
+  position:relative;
+  isolation:isolate;
+  background-color:#070708;
+  background-image:url("audience-background.jpg");
+  background-position:center center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+.services-main::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background:linear-gradient(180deg,rgba(5,5,7,.54),rgba(5,5,7,.43) 44%,rgba(5,5,7,.60));
+}
+.services-main > section {
+  position:relative;
+  z-index:1;
+  background:transparent !important;
+}
+.services-main .services-hero,
+.services-main .offer-section {
+  background:transparent !important;
+  background-image:none !important;
+}
+.services-main .services-vignette,
+.services-main .offer-shade { display:none !important; }
+
+@media (max-width:760px) {
+  .stage-backdrop img {
+    opacity:.82;
+    object-position:center center;
+    animation-duration:27s;
+    -webkit-animation-duration:27s;
+  }
+  .home-nav { gap:10px; flex-wrap:nowrap; }
+  .home-nav a { padding:11px 12px !important; font-size:10px !important; letter-spacing:.12em !important; }
+  .services-main {
+    background-image:url("services-fullpage-mobile.jpg") !important;
+    background-size:100% 100% !important;
+    background-position:center top !important;
+    background-repeat:no-repeat !important;
+  }
+  .services-main::before {
+    background:linear-gradient(180deg,rgba(5,5,7,.50),rgba(5,5,7,.44) 48%,rgba(5,5,7,.58));
+  }
+  .services-main .services-hero,
+  .services-main .offer-section {
+    background:transparent !important;
+    background-image:none !important;
+  }
+}
+@media (prefers-reduced-motion:reduce) {
+  .stage-backdrop img {
+    animation:none !important;
+    -webkit-animation:none !important;
+    transform:none !important;
+    -webkit-transform:none !important;
+  }
+}

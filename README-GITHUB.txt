@@ -49,3 +49,10 @@ LETZTER DESIGN-FEINSCHLIFF:
 - Auf der Startseite bewegen sich die Buehnenlichter sehr langsam und dezent; das Bild ist etwas dunkler.
 - Die Startseiten-Buttons erhalten beim Darueberfahren/Antippen einen transparent-roten, leicht leuchtenden Zustand.
 - Bitte weiterhin alle Dateien inklusive audience-background-mobile.jpg und stage-lights-mobile.jpg hochladen.
+
+
+NEUE KORREKTUR:
+- Startseiten-Buehnenlicht: sanftes horizontales Schwenken mit iOS-Safari-kompatiblen CSS-Animationen (WebKit-Praefix).
+- Startseiten-Buttons: transparenter roter Rechteck-Zustand fuer Maus, Tastatur und Touch; Touch wird zusaetzlich per Pointer-Ereignis sichtbar gemacht.
+- Leistungsseite: exakt ein gemeinsamer Hintergrund fuer Intro und Leistungskaestchen. Auf Mobil wird ein einziges hohes Hintergrundbild services-fullpage-mobile.jpg fuer die gesamte Seite verwendet.
+- Bitte unbedingt services-fullpage-mobile.jpg mit hochladen. Es liegt direkt neben index.html und styles.css.
