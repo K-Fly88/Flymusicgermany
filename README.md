@@ -1,14 +1,12 @@
-# Flymusic Website
+# Flymusic Website – Premium Lichtdesign
 
-Alle Seiten und Styles liegen gemeinsam in diesem Ordner. Das Original-Logo ist direkt in `index.html` eingebettet – es gibt keinen separaten Logo-Asset-Ordner mehr.
+Die Website-Dateien liegen in diesem Ordner. Das vollständige Original-Logo ist direkt in `index.html` eingebettet; es wird keine separate Logo-Datei und kein Assets-Ordner benötigt.
 
-Dateien:
-- `index.html` – Startseite mit Lichtschein- und Logo-Einblendung
-- `leistungen.html` – Vorstellungstext und animierte Leistungskarten
+- `index.html` – Startseite mit sanftem Lichtfleck und Logo-Einblendung
+- `leistungen.html` – Vorstellungstext und drei animierte Leistungsbereiche
 - `kontakt.html` – Kontaktseite
-- `impressum.html` – Impressum-Entwurf
-- `datenschutz.html` – Datenschutzhinweis-Entwurf
-- `styles.css` – gemeinsames Design
+- `impressum.html` – Impressum
+- `datenschutz.html` – Datenschutzhinweise
+- `styles.css` – durchgängiges Design und Lichtanimationen
 
-Für GitHub Pages müssen diese Dateien direkt im Repository-Hauptverzeichnis liegen, nicht in einem zusätzlichen Unterordner.
-Hinweis: Das Kontaktformular ist ohne angebundenen Versanddienst nicht funktionsfähig. Impressum und Datenschutzhinweise vor Veröffentlichung rechtlich vervollständigen und prüfen.
+Für GitHub Pages die Dateien direkt ins Hauptverzeichnis des Repositorys legen, nicht in einen zusätzlichen Unterordner.
