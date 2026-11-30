@@ -1,24 +1,31 @@
-# Flymusic Website – Premium Lichtdesign
+# FLYMUSIC – Website im neuen Referenzdesign
 
-Die Website-Dateien liegen in diesem Ordner. Das vollständige Original-Logo ist direkt in `index.html` eingebettet; es wird keine separate Logo-Datei und kein Assets-Ordner benötigt.
+Dieses Paket setzt das gezeigte Design als **mehrseitige Website** um. Es ist keine einzige lange Scroll-Seite:
+- `index.html` = eigenständige Startseite mit animiertem Original-Logo
+- `leistungen.html` = eigenständige Seite „Unsere Leistungen“ mit dem vollständigen Booking-Text und drei separaten Leistungskarten
+- `kontakt.html` = eigenständige Kontaktseite mit dunklem Formular und roten Akzenten
+- `impressum.html` = eigenständige Impressumsseite
+- `datenschutz.html` = eigenständige Datenschutzseite
+- `styles.css` = gemeinsames Erscheinungsbild für alle Seiten
 
-- `index.html` – Startseite mit sanftem Lichtfleck und Logo-Einblendung
-- `leistungen.html` – Vorstellungstext und drei animierte Leistungsbereiche
-- `kontakt.html` – Kontaktseite
-- `impressum.html` – Impressum
-- `datenschutz.html` – Datenschutzhinweise
-- `styles.css` – durchgängiges Design und Lichtanimationen
+## Gestaltung
+Das Design orientiert sich am bereitgestellten Bild: dunkle, atmosphärische Konzert-Optik, dezente Lichtbewegung, helle gut lesbare Schrift, feine rote Akzente und klare Navigation. Das Original-Logo bleibt eingebettet in der Startseite; es wird nicht in einem separaten Asset-Ordner abgelegt. Das FM-Zeichen bleibt rot; Rahmen und FLYMUSIC-Schriftzug bleiben schwarz wie im Original.
 
-Für GitHub Pages die Dateien direkt ins Hauptverzeichnis des Repositorys legen, nicht in einen zusätzlichen Unterordner.
+Auf der Startseite erhält das Logo eine leichte, elegante Bewegung und einen wandernden Glanz. Ein langsamer Lichtstrahl bewegt sich im Hintergrund. Auf den Unterseiten bleibt ebenfalls eine dezente, dauerhafte Lichtbewegung im Hintergrund. Die Booking-Texte und Leistungsbeschreibungen erscheinen nacheinander. Das Kontaktformular erhält rote Linien, Fokusrahmen und einen roten Sende-Button.
 
-Kontaktformular: öffnet das lokale E-Mail-Programm und adressiert die Nachricht an info@flymusicgermany.de. Der Nutzer muss dort selbst auf Senden klicken; es ist kein serverseitiger Mailversand eingerichtet.
+## So veröffentlichst du die Website mit GitHub Pages
+GitHub „versteht“ keine Designbeschreibung in einer README-Datei und setzt sie nicht automatisch um. GitHub Pages zeigt exakt die HTML- und CSS-Dateien an. Deshalb müssen die Dateien aus diesem ZIP ersetzt werden:
 
-Safari-Korrektur: Das Logo selbst hat keine CSS-Filter-, Transform- oder Opacity-Animation mehr. Die Lichtwirkung liegt ausschließlich auf separaten Hintergrundebenen, um weiße Compositing-Flächen auf iOS zu vermeiden.
+1. ZIP auf deinem Computer entpacken.
+2. Den Ordner `Flymusic-Website` öffnen.
+3. Die Dateien `index.html`, `leistungen.html`, `kontakt.html`, `impressum.html`, `datenschutz.html`, `styles.css` und `README.md` markieren.
+4. Alle markierten Dateien direkt in das Hauptverzeichnis (Root) deines GitHub-Repositorys hochladen – nicht den Ordner `Flymusic-Website` als Unterordner hochladen.
+5. Gleichnamige alte Dateien ersetzen. Vorher bei Bedarf eine Sicherung anlegen.
+6. In GitHub „Commit changes“ auswählen.
+7. Einige Minuten warten und die Website neu laden. Falls noch das alte Design erscheint, in Safari einen privaten Tab testen oder den Cache umgehen.
 
-## Datenschutz / technische Annahmen
-Die Datenschutzhinweise beschreiben den derzeitigen Stand dieser ZIP: GitHub Pages als Website-Hosting, STRATO für Domain/E-Mail, keine Analytics- oder Marketing-Tracker und lokal verfügbare Systemschriften. Die Kontaktseite öffnet derzeit weiterhin das lokale E-Mail-Programm; sie sendet noch keine Formulardaten direkt vom Webserver.
-Vor dem Livegang müssen insbesondere die rechtliche Betreiberbezeichnung/Rechtsform sowie die tatsächliche Hosting-Konfiguration geprüft werden. Wird die Website von GitHub Pages auf STRATO-Webhosting umgestellt oder ein serverseitiges Kontaktformular eingerichtet, muss die Datenschutzerklärung entsprechend angepasst werden.
+## Kontaktformular – wichtiger Hinweis
+Die aktuelle Kontaktseite enthält die E-Mail-Adresse `info@flymusicgermany.de`. Das vorhandene Formular öffnet beim Absenden ein E-Mail-Programm (`mailto`). Es sendet nicht lautlos im Hintergrund an STRATO. Für den gewünschten direkten Versand ohne Öffnen einer Mail-App ist ein serverseitiger Formular-Endpunkt erforderlich, z. B. über STRATO-Webhosting/PHP. Das ist von der reinen Gestaltung getrennt und muss eingerichtet werden.
 
-Logo/Licht-Update: Das Logo ist direkt als transparente PNG-Daten in index.html eingebettet (kein separater Assets-Ordner). Es wird nicht per CSS-Filter oder Animation verändert. Der Hintergrundglanz besteht aus sehr langsamen, weichen radialen Lichtflächen statt eines quer laufenden Lichtstreifens; die Helligkeit wurde reduziert.
-
-Logo-Farbkorrektur: Die Startseite verwendet jetzt das Original-Logo mit schwarzem Schriftzug und schwarzem Rahmen sowie rotem FM-Zeichen. Die transparente PNG-Datei ist direkt in index.html eingebettet; es gibt dafür keinen separaten Assets-Ordner. Der Hintergrund erhält einen breiten, weichen, langsam fließenden Lichtglanz.
+## Datenschutz
+Die Datenschutzerklärung ist auf den bislang bekannten Angaben und der bisherigen GitHub-Pages-/STRATO-Konfiguration aufgebaut. Wenn sich Hosting oder Formularversand ändert, müssen die entsprechenden Abschnitte angepasst werden. Eine rechtliche Prüfung kann die Datei nicht ersetzen.
