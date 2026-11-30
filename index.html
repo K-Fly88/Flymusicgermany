@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FLYMUSIC BOOKING – Von Künstlern. Für Künstler. Konzertplanung, Festivalplanung und komplette Tourneen.">
+  <title>FLYMUSIC BOOKING</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Hauptnavigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#leistungen">Unsere Leistungen</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-label="FLYMUSIC BOOKING">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <img class="brand-logo" src="assets/flymusic-original-logo.png" alt="FLYMUSIC – Original-Logo">
+      <a class="scroll-cue" href="#leistungen" aria-label="Zu unseren Leistungen">⌄</a>
+    </section>
+
+    <section class="services" id="leistungen">
+      <div class="stage-lights" aria-hidden="true"></div>
+      <div class="crowd" aria-hidden="true"></div>
+      <div class="section-inner">
+        <p class="eyebrow reveal">FLYMUSIC BOOKING</p>
+        <h1 class="section-title reveal">Unsere Leistungen</h1>
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-number">01</span>
+            <div class="service-icon" aria-hidden="true">▦</div>
+            <h2>Konzertplanung</h2>
+            <p>Professionelle Planung und Organisation von Konzerten – von der ersten Anfrage bis zur erfolgreichen Durchführung.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">02</span>
+            <div class="service-icon" aria-hidden="true">⌁</div>
+            <h2>Festivalplanung</h2>
+            <p>Individuelle Planung und Koordination von Festivalauftritten und Veranstaltungen.</p>
+          </article>
+          <article class="service-card reveal">
+            <span class="service-number">03</span>
+            <div class="service-icon" aria-hidden="true">⟋</div>
+            <h2>Komplette Tourneen</h2>
+            <p>Ganzheitliche Betreuung und Koordination kompletter Tourneen – professionell, strukturiert und aus einer Hand.</p>
+          </article>
+        </div>
+        <p class="services-claim reveal">Von der ersten Anfrage bis zur finalen Abrechnung –<br> wir bieten alles aus einer Hand.</p>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt">
+      <div class="contact-copy reveal">
+        <p class="eyebrow">Kontakt</p>
+        <h2>Jetzt<br>Anfragen</h2>
+        <p>Du planst ein Konzert, Festival oder eine Tournee und möchtest mit uns zusammenarbeiten?</p>
+        <p>Wir freuen uns auf deine Anfrage.</p>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <div class="form-row">
+          <label><span>Name *</span><input name="name" autocomplete="name" required></label>
+          <label><span>E-Mail-Adresse *</span><input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <label><span>Betreff</span>
+          <select name="subject">
+            <option value="Booking-Anfrage">Booking-Anfrage</option>
+            <option value="Konzertplanung">Konzertplanung</option>
+            <option value="Festivalplanung">Festivalplanung</option>
+            <option value="Tourneeplanung">Tourneeplanung</option>
+            <option value="Sonstiges">Sonstiges</option>
+          </select>
+        </label>
+        <label><span>Deine Nachricht *</span><textarea name="message" rows="6" required></textarea></label>
+        <label class="privacy-check"><input type="checkbox" required><span>Ich habe die Datenschutzhinweise gelesen.</span></label>
+        <button type="submit">Anfrage senden <span aria-hidden="true">→</span></button>
+        <p class="form-note">Das Formular öffnet dein E-Mail-Programm. Für direkten Versand bitte einen Formular-Dienst oder Server-Endpunkt einrichten.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>FLYMUSIC BOOKING</span>
+    <span>Vürfels 21, 51427 Bergisch Gladbach</span>
+    <span><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
