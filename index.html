@@ -7,7 +7,14 @@
 </head>
 <body class="home-page">
 <main class="home-hero">
-  <div class="stage-backdrop" aria-hidden="true"><img src="stage-lights.jpg" alt=""></div>
+  <div class="stage-backdrop" aria-hidden="true">
+    <picture>
+      <source media="(max-width:760px)" srcset="stage-lights-mobile.jpg">
+      <img src="stage-lights.jpg" alt="">
+    </picture>
+    <span class="moving-beam beam-a"></span><span class="moving-beam beam-b"></span>
+    <span class="moving-beam beam-c"></span><span class="moving-beam beam-d"></span>
+  </div>
   <div class="light-sweep light-sweep-one" aria-hidden="true"></div>
   <div class="light-sweep light-sweep-two" aria-hidden="true"></div>
   <div class="home-content">
