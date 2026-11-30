@@ -1,19 +1,14 @@
-# Flymusic – dunkler Website-Entwurf
+# Flymusic Website
 
-## Dateien
-- `index.html` – dunkle Startseite mit Original-Logo, Lichtschein und drei Navigationsbuttons
-- `leistungen.html` – eigenständige Leistungsseite
-- `kontakt.html` – eigenständige Kontaktseite (Formularversand noch nicht eingerichtet)
-- `impressum.html` – Impressumsentwurf mit Flymusic und Kevin Sieger
-- `datenschutz.html` – Datenschutz-Arbeitsentwurf
-- `styles.css` – Gestaltung und Animation
-- `assets/` – bereitgestelltes Original-Logo und Konzert-Hintergrund
+Alle Seiten und Styles liegen gemeinsam in diesem Ordner. Das Original-Logo ist direkt in `index.html` eingebettet – es gibt keinen separaten Logo-Asset-Ordner mehr.
 
-## Veröffentlichung
-Alle Dateien und der Ordner `assets` müssen im Repository-Root liegen. Die bisherige Website erst nach Sicherung ersetzen.
+Dateien:
+- `index.html` – Startseite mit Lichtschein- und Logo-Einblendung
+- `leistungen.html` – Vorstellungstext und animierte Leistungskarten
+- `kontakt.html` – Kontaktseite
+- `impressum.html` – Impressum-Entwurf
+- `datenschutz.html` – Datenschutzhinweis-Entwurf
+- `styles.css` – gemeinsames Design
 
-## Vor Livegang
-1. Kontaktformular mit einer echten Versandlösung verbinden und Datenschutzhinweise aktualisieren.
-2. Impressum und Datenschutz rechtlich vervollständigen und prüfen.
-3. Domain-/HTTPS-Einstellungen testen.
-4. Sicherstellen, dass `assets/flymusic-original-logo.png` vorhanden ist.
+Für GitHub Pages müssen diese Dateien direkt im Repository-Hauptverzeichnis liegen, nicht in einem zusätzlichen Unterordner.
+Hinweis: Das Kontaktformular ist ohne angebundenen Versanddienst nicht funktionsfähig. Impressum und Datenschutzhinweise vor Veröffentlichung rechtlich vervollständigen und prüfen.
