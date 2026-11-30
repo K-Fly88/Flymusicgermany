@@ -1,15 +1,17 @@
-// Kleine Einblendanimation; die Seite bleibt auch ohne JavaScript vollständig nutzbar.
+// Dezente Einblendungen beim Scrollen. Die Seite bleibt auch ohne JavaScript vollständig lesbar.
+document.documentElement.classList.add('js-ready');
 (function () {
   const items = document.querySelectorAll('.reveal');
+  if (!items.length) return;
   if (!('IntersectionObserver' in window)) {
     items.forEach(item => item.classList.add('is-visible'));
     return;
   }
-  const observer = new IntersectionObserver((entries) => {
+  const observer = new IntersectionObserver((entries, obs) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
         entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
+        obs.unobserve(entry.target);
       }
     });
   }, { threshold: 0.12 });

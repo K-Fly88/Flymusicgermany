@@ -1,45 +1,47 @@
-FLYMUSIC – NEUES DESIGNPAKET
-================================
+FLYMUSIC – AKTUALISIERTE WEBSITE
+=================================
 
-WICHTIG: Alle Website-Dateien liegen direkt im ZIP-Hauptordner.
-Es gibt KEINEN separaten assets-Ordner. Die beiden Hintergrundbilder sind
-direkt in styles.css eingebettet, damit GitHub Pages keine Bildpfade aus
-einem zusätzlichen Ordner auflösen muss.
+Alle Dateien liegen direkt im ZIP-Hauptordner. Es gibt keinen assets-Unterordner.
+Bitte alle Dateien gemeinsam in die oberste Ebene des GitHub-Repositories laden.
 
-Dateien:
-- index.html
-- leistungen.html
-- kontakt.html
-- impressum.html
-- datenschutz.html
-- styles.css
-- script.js
+WICHTIGSTE DATEIEN
+- index.html: Startseite
+- leistungen.html: komplett neu gestaltete Leistungsseite
+- kontakt.html: Kontaktseite
+- impressum.html: Impressum
+- datenschutz.html: Datenschutzerklärung
+- styles.css: Design, responsive Layout und Animationen
+- script.js: dezente Einblendungen beim Scrollen
+- flymusic-logo.png: Original-Logo
+- stage-lights.jpg: Bühnenlicht-Hintergrund der Startseite
+- audience-background.jpg: neu generiertes Bühnen-/Publikumsbild für die Leistungsseite
+- contact-crowd-background.jpg: Hintergrund für Kontakt
 
-Designänderungen:
-- Startseite: eigenständiger Bühnenlicht-Hintergrund OHNE Publikum.
-- Das Original-Logo bleibt als separates, unverändertes Bild im HTML eingebettet.
-- Home / Unsere Leistungen / Kontakt stehen direkt unter dem Logo.
-- Aktiver bzw. angeklickter Navigationspunkt erhält einen roten Glow.
-- Langsame, dezente Lichtbewegung im Hintergrund.
-- Unsere Leistungen: Konzertpublikum als Hintergrund; Texte und drei Leistungs-Karten liegen darüber.
-- Texte bleiben echte HTML-Texte und sind damit lesbar, responsiv und änderbar.
-- Kontakt: Kontaktmöglichkeit über info@flymusicgermany.de.
+NEUER AUFBAU DER LEISTUNGSSEITE
+Die Leistungsseite wurde neu aufgebaut. Das Bühnen- und Publikumsbild liegt als vollflächiger Hintergrund.
+Die Texte stehen darüber in einer dunklen, leicht transparenten Fläche, damit sie gut lesbar bleiben.
+Die drei Leistungen erscheinen als eigene transparente Karten:
+1. Konzertplanung
+2. Festivalplanung
+3. Komplette Tourneen
+Der zuvor gelieferte Beschreibungstext ist vollständig enthalten. Beim Scrollen werden Textbereiche
+und Leistungskarten sanft eingeblendet. Auf Mobilgeräten werden die Karten untereinander angezeigt.
 
-UPLOAD AUF GITHUB PAGES:
-1. ZIP auf dem Computer herunterladen und vollständig entpacken.
-2. Den GitHub-Repository-Ordner öffnen.
-3. Die sieben oben genannten Dateien direkt im Hauptverzeichnis des Repositorys ersetzen.
-4. Nicht in einen zusätzlichen Unterordner hochladen.
-5. Alte Version vorher lokal sichern.
-6. Alle sieben Dateien gemeinsam committen.
-7. Nach dem Commit 2–5 Minuten warten und die Website neu laden.
-8. Falls die alte Version erscheint: Browser-Cache umgehen (Mac: Cmd+Shift+R; Windows: Strg+F5).
+SO HOCHLADEN
+1. ZIP vollständig entpacken.
+2. Alle Dateien im entpackten Ordner markieren.
+3. Im GitHub-Repository in die oberste Ebene gehen.
+4. Alte gleichnamige Dateien ersetzen und alle Bilddateien mit hochladen.
+5. Sicherstellen, dass index.html, styles.css und audience-background.jpg direkt nebeneinander liegen.
+6. Commit changes auswählen und warten, bis GitHub Pages veröffentlicht hat.
 
-BITTE BEACHTEN:
-- Ein ZIP selbst wird nicht von GitHub Pages entpackt oder veröffentlicht.
-- Nur die sieben Website-Dateien hochladen; diese README ist nur eine Anleitung.
-- Das Kontaktformular verwendet derzeit mailto und öffnet das E-Mail-Programm.
-  Ein Formular, das ohne externen Dienst direkt serverseitig an STRATO zustellt,
-  benötigt eine serverseitige Komponente (z. B. PHP auf STRATO-Webhosting).
-- Datenschutz/Impressum bitte vor Livegang rechtlich auf tatsächliche Hosting-
-  und Kontaktprozesse prüfen lassen.
+NICHT IN EINEN EXTRA-ORDNER VERSCHIEBEN
+Die Bilddateien liegen absichtlich direkt neben den HTML-Dateien. Die Pfade in den Seiten erwarten
+genau diese Struktur.
+
+KONTAKTFORMULAR
+Die Kontaktseite öffnet derzeit – wie zuletzt besprochen – eine vorbereitete E-Mail an
+info@flymusicgermany.de. Für direkten Versand ohne Öffnen eines Mailprogramms ist ein
+serverseitiger Formular-Dienst oder eine passende STRATO-Mailserver-Integration erforderlich.
+
+Hinweis: Diese ZIP-Datei lädt nicht selbst zu GitHub hoch und ändert die Live-Website nicht automatisch.
