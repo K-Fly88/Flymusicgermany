@@ -204,3 +204,166 @@ a{color:inherit;text-decoration:none}
     animation:none!important;
   }
 }
+
+
+/* === EINHEITLICHES LICHTDESIGN AUF ALLEN SEITEN ===
+   Ein globaler Effekt am Viewport statt separater Lichtstrahlen je Abschnitt.
+   Dadurch gibt es keine unterschiedlichen Endpunkte an Footer/Impressum. */
+html, body { min-height:100%; background:#070709; }
+body {
+  position:relative; isolation:isolate;
+  background:
+    radial-gradient(ellipse at 50% 20%,rgba(255,230,207,.055),transparent 42%),
+    linear-gradient(145deg,#08080b 0%,#111014 48%,#070709 100%);
+}
+body::before {
+  content:""; position:fixed; z-index:0; pointer-events:none;
+  top:-70vh; left:-110vw; width:230vw; height:240vh;
+  background:linear-gradient(112deg,transparent 0 42%,
+    rgba(255,238,218,.012) 46%,rgba(255,226,197,.055) 48.5%,
+    rgba(255,247,230,.20) 49.7%,rgba(255,255,255,.30) 50%,
+    rgba(255,235,211,.13) 50.6%,rgba(226,197,164,.025) 53%,transparent 58%);
+  filter:blur(15px); -webkit-filter:blur(15px);
+  transform:translate3d(-45vw,0,0) rotate(-8deg);
+  animation:flymusicGlobalGlanz 30s linear infinite;
+  opacity:.88; will-change:transform; backface-visibility:hidden;
+}
+body::after {
+  content:""; position:fixed; z-index:0; pointer-events:none; inset:0;
+  background:
+    radial-gradient(ellipse at 50% 35%,rgba(255,233,211,.055),transparent 48%),
+    radial-gradient(ellipse at 8% 72%,rgba(190,35,35,.045),transparent 34%);
+  animation:flymusicAmbient 17s ease-in-out infinite alternate;
+}
+@keyframes flymusicGlobalGlanz {
+  0% { transform:translate3d(-45vw,0,0) rotate(-8deg); opacity:0; }
+  8% { opacity:.78; } 48% { opacity:.96; } 91% { opacity:.72; }
+  100% { transform:translate3d(45vw,0,0) rotate(-8deg); opacity:0; }
+}
+@keyframes flymusicAmbient { from { opacity:.42; } to { opacity:1; } }
+.site-shell { position:relative; z-index:1; background:transparent!important; overflow:visible; }
+.site-shell::before,.site-shell::after { display:none!important; animation:none!important; }
+.hero { background:radial-gradient(ellipse at 50% 46%,rgba(255,235,215,.065),transparent 48%)!important; }
+.hero::before {
+  background:radial-gradient(ellipse at 50% 46%,rgba(255,235,215,.10),transparent 43%),
+    linear-gradient(180deg,transparent 65%,rgba(0,0,0,.24))!important;
+  animation:none!important; filter:none!important;
+}
+.hero::after { display:none!important; animation:none!important; }
+.logo-stage {
+  filter:drop-shadow(0 0 26px rgba(255,226,197,.22))
+         drop-shadow(0 0 54px rgba(255,205,166,.12));
+}
+.logo-stage::before {
+  width:165%!important; height:165%!important;
+  background:radial-gradient(ellipse at 50% 48%,rgba(255,248,237,.36) 0%,
+    rgba(255,230,208,.23) 20%,rgba(242,194,158,.12) 40%,
+    rgba(211,153,119,.045) 58%,transparent 73%)!important;
+  filter:blur(13px)!important;
+  animation:logoGlow 6.5s ease-in-out infinite alternate!important;
+}
+.logo-stage::after { display:none!important; }
+.brand-logo { background:transparent!important; }
+@media(max-width:760px) {
+  body::before { left:-125vw; width:250vw; filter:blur(12px); -webkit-filter:blur(12px); animation-duration:32s; }
+  .logo-stage::before { width:155%!important; height:155%!important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  body::before { animation:none!important; opacity:.2; }
+  body::after,.logo-stage::before { animation:none!important; }
+}
+
+
+/* === REFERENZNAHE FLYMUSIC-GESTALTUNG ===
+   Die gelieferten Bildausschnitte bilden die feste visuelle Grundlage.
+   Alle Navigationslinks bleiben echte, anklickbare HTML-Elemente. */
+body.home-page { background:#080709; }
+.home-shell { overflow:visible; background:#080709!important; }
+.reference-hero {
+  position:relative; z-index:1; width:100%;
+  min-height:0; height:min(72vw, min(100svh, 560px));
+  aspect-ratio:1170 / 442;
+  padding:0; overflow:hidden; isolation:isolate;
+  background-image:url("assets/home-light-reference.jpg");
+  background-size:cover; background-position:center center;
+  background-repeat:no-repeat;
+}
+.reference-hero::before {
+  content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:linear-gradient(112deg,transparent 28%,rgba(255,244,228,.015) 42%,
+    rgba(255,238,218,.08) 49%,rgba(255,255,255,.16) 50%,
+    rgba(255,229,205,.07) 51%,transparent 64%);
+  background-size:220% 100%; background-position:-130% center;
+  animation:referenceBeamSweep 19s ease-in-out infinite;
+  mix-blend-mode:screen; filter:blur(7px);
+}
+.reference-hero::after {
+  content:""; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:radial-gradient(ellipse at 50% 47%,rgba(255,241,222,.10),transparent 40%);
+  animation:referenceGlow 7s ease-in-out infinite alternate;
+}
+@keyframes referenceBeamSweep {
+  0% { background-position:-130% center; opacity:.2; }
+  45% { opacity:.9; }
+  100% { background-position:130% center; opacity:.25; }
+}
+@keyframes referenceGlow { from{opacity:.55} to{opacity:1} }
+.reference-nav {
+  position:absolute!important; z-index:4!important;
+  top:0!important; left:0!important; right:0!important;
+  width:100%!important; height:15%!important; min-height:42px!important;
+  display:block!important; padding:0!important; margin:0!important;
+}
+.reference-link { position:absolute; top:0; height:100%; display:block; }
+.reference-link:focus-visible { outline:2px solid #e52d2d; outline-offset:-5px; }
+.home-link { left:27%; width:12%; }
+.services-link { left:39%; width:24%; }
+.contact-link { left:63%; width:14%; }
+.reference-hero .logo-stage, .reference-hero .brand-logo { display:none!important; }
+.services-reference-banner {
+  position:relative; width:100%; aspect-ratio:1170 / 280;
+  min-height:220px; max-height:380px; overflow:hidden; isolation:isolate;
+  margin:0 0 clamp(28px,5vw,58px);
+  background:#100e10 url("assets/services-stage-reference.jpg") center center / cover no-repeat;
+}
+.services-reference-banner::before {
+  content:""; position:absolute; inset:-20% -45%; pointer-events:none; z-index:1;
+  background:linear-gradient(112deg,transparent 38%,rgba(255,237,218,.025) 46%,
+    rgba(255,229,207,.13) 49.5%,rgba(255,255,255,.18) 50%,
+    rgba(255,225,199,.08) 51%,transparent 59%);
+  transform:translateX(-70%) rotate(-3deg);
+  filter:blur(9px); mix-blend-mode:screen;
+  animation:servicesBeamSweep 23s ease-in-out infinite;
+}
+@keyframes servicesBeamSweep {
+  0% { transform:translateX(-70%) rotate(-3deg); opacity:.25; }
+  50% { opacity:.85; }
+  100% { transform:translateX(70%) rotate(-3deg); opacity:.25; }
+}
+.services-reference-banner::after {
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:2;
+  background:linear-gradient(180deg,rgba(0,0,0,.03),transparent 58%,rgba(0,0,0,.12));
+}
+.page-main { position:relative; z-index:1; }
+.service-intro,.service-list,.service-card { color:#f4f1ed; }
+@media(max-width:760px) {
+  .reference-hero {
+    height:68svh; min-height:390px; max-height:620px;
+    aspect-ratio:auto; background-size:auto 100%;
+    background-position:center center;
+  }
+  .reference-nav { top:0!important; height:13%!important; }
+  .home-link { left:25%; width:15%; }
+  .services-link { left:40%; width:27%; }
+  .contact-link { left:67%; width:15%; }
+  .services-reference-banner {
+    aspect-ratio:auto; height:245px; min-height:245px;
+    background-size:auto 100%; background-position:center center;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  .reference-hero::before,.reference-hero::after,.services-reference-banner::before { animation:none!important; }
+}
+
+/* Disable earlier generic global overlay so the reference lighting stays composed and contained. */
+body::before, body::after { display:none!important; }

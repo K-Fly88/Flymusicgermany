@@ -33,3 +33,19 @@ Die Datenschutzerklärung ist auf den bislang bekannten Angaben und der bisherig
 
 ## Lichtdesign – Referenzbild
 Die Startseite orientiert sich am zuletzt gelieferten Referenzbild: dunkle, hochwertige Konzertatmosphäre mit warmen, fächerförmigen Lichtstrahlen. Ein langer, breiter Glanzstrahl fliesst langsam und dauerhaft quer über die Seite. Der kurze Lichtreflex direkt über dem Logo ist deaktiviert. Hinter dem Original-Logo liegt ein intensiverer, warmer Lichtschein, der weich pulsiert. Die Original-Logo-Grafik selbst wird nicht farblich verändert. Die lange Glanzbahn läuft auch auf den einzelnen Unterseiten weiter.
+
+
+## Design-Referenz und einheitliche Lichtanimation
+`DESIGNREFERENZ-FLYMUSIC.jpg` ist das gelieferte Beispielbild und liegt diesem Paket als visuelle Referenz bei. GitHub Pages interpretiert ein Bild nicht automatisch als Design-Anweisung; die Umsetzung steckt deshalb zusätzlich in `styles.css`.
+
+Die Lichtanimation liegt zentral auf `body::before` und `body::after`. Getrennte Glanzstrahlen für Hero, Footer oder einzelne Unterseiten sind deaktiviert. Home, Unsere Leistungen, Kontakt, Impressum und Datenschutz verwenden dadurch dieselbe langsam laufende Lichtbahn auf Viewport-Ebene. Sie ist nicht an die Höhe einzelner Bereiche gebunden und hat deshalb keine unterschiedlichen Endpunkte an der Fußzeile.
+
+Der Logo-Lichtschein ist separat und bleibt hinter dem Original-Logo. Die Logo-Grafik und ihre Farben werden nicht verändert.
+
+
+## Aktuelle Bildvorlage – Referenznahes Layout
+- `assets/home-light-reference.jpg`: Bildvorlage für den Startseiten-Aufbau mit Logo, Lichtstrahlen und Navigation.
+- `assets/services-stage-reference.jpg`: Bühnen-/Publikumsbild für den oberen Bereich der Leistungsseite.
+- Die Texte der Leistungsseite und die drei ausführlichen Leistungspunkte wurden aus der vorherigen Version beibehalten.
+- Die drei Navigationsbereiche auf der Startseite sind unsichtbare, aber echte HTML-Links und bleiben anklickbar.
+- Die Lichtbewegung wird dezent als CSS-Animation über die Bildbereiche gelegt. Die Bildmotive selbst bleiben unverfälscht.
