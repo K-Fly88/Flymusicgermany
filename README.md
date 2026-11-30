@@ -1,20 +1,19 @@
-# FLYMUSIC BOOKING – Website
+# Flymusic – dunkler Website-Entwurf
 
-Eine responsive One-Page-Website mit weißem Logo-Einstieg, Lichtschein-Animation, dunklem Leistungsbereich und Kontaktformular.
+## Dateien
+- `index.html` – dunkle Startseite mit Original-Logo, Lichtschein und drei Navigationsbuttons
+- `leistungen.html` – eigenständige Leistungsseite
+- `kontakt.html` – eigenständige Kontaktseite (Formularversand noch nicht eingerichtet)
+- `impressum.html` – Impressumsentwurf mit Flymusic und Kevin Sieger
+- `datenschutz.html` – Datenschutz-Arbeitsentwurf
+- `styles.css` – Gestaltung und Animation
+- `assets/` – bereitgestelltes Original-Logo und Konzert-Hintergrund
 
-## Lokal ansehen
-`index.html` im Browser öffnen. Für lokale Entwicklung kann z. B. die VS-Code-Erweiterung Live Server verwendet werden.
+## Veröffentlichung
+Alle Dateien und der Ordner `assets` müssen im Repository-Root liegen. Die bisherige Website erst nach Sicherung ersetzen.
 
-## Auf GitHub Pages veröffentlichen
-1. Neues GitHub-Repository erstellen.
-2. Alle Dateien aus diesem Ordner hochladen (Ordnerstruktur beibehalten).
-3. In **Settings → Pages** als Quelle `Deploy from a branch` und Branch `main` / `/ (root)` wählen.
-4. Speichern; GitHub Pages veröffentlicht die Website.
-
-## Vor dem Livegang noch ergänzen
-- In `script.js` die Konstante `CONTACT_EMAIL` durch eure echte Empfängeradresse ersetzen. Aktuell öffnet das Formular nach dem Eintragen das E-Mail-Programm des Besuchers (mailto), es versendet nicht serverseitig.
-- Impressum und Datenschutzerklärung mit den vollständigen rechtlichen Unternehmensangaben und tatsächlich eingesetzten Diensten vervollständigen.
-- Für echten Formularversand kann ein Formularanbieter oder ein eigener Server-Endpunkt angebunden werden.
-
-## Logo
-`assets/flymusic-original-logo.png` enthält das aus dem bereitgestellten Bild ausgeschnittene Originalmotiv. Das Logo selbst wurde nicht nachgezeichnet, eingefärbt oder typografisch verändert.
+## Vor Livegang
+1. Kontaktformular mit einer echten Versandlösung verbinden und Datenschutzhinweise aktualisieren.
+2. Impressum und Datenschutz rechtlich vervollständigen und prüfen.
+3. Domain-/HTTPS-Einstellungen testen.
+4. Sicherstellen, dass `assets/flymusic-original-logo.png` vorhanden ist.
