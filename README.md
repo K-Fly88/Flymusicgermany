@@ -29,3 +29,7 @@ Die aktuelle Kontaktseite enthält die E-Mail-Adresse `info@flymusicgermany.de`.
 
 ## Datenschutz
 Die Datenschutzerklärung ist auf den bislang bekannten Angaben und der bisherigen GitHub-Pages-/STRATO-Konfiguration aufgebaut. Wenn sich Hosting oder Formularversand ändert, müssen die entsprechenden Abschnitte angepasst werden. Eine rechtliche Prüfung kann die Datei nicht ersetzen.
+
+
+## Lichtdesign – Referenzbild
+Die Startseite orientiert sich am zuletzt gelieferten Referenzbild: dunkle, hochwertige Konzertatmosphäre mit warmen, fächerförmigen Lichtstrahlen. Ein langer, breiter Glanzstrahl fliesst langsam und dauerhaft quer über die Seite. Der kurze Lichtreflex direkt über dem Logo ist deaktiviert. Hinter dem Original-Logo liegt ein intensiverer, warmer Lichtschein, der weich pulsiert. Die Original-Logo-Grafik selbst wird nicht farblich verändert. Die lange Glanzbahn läuft auch auf den einzelnen Unterseiten weiter.
