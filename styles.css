@@ -568,3 +568,70 @@
  .collab-times{font-size:30px}
  .collab-contact{font-size:10px;gap:10px}
 }
+
+
+/* SAFARI MOBILE FIX: gemeinsame Logos bleiben kompakt nebeneinander.
+   Desktop-Regeln oberhalb bleiben unveraendert. */
+@media screen and (max-width: 760px) {
+  .services-page .collab-section {
+    width: auto !important;
+    max-width: none !important;
+    margin: 42px 14px 42px !important;
+    padding: 30px 14px 28px !important;
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+  }
+  .services-page .collab-logos {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 8px !important;
+    margin: 24px auto 18px !important;
+    box-sizing: border-box !important;
+  }
+  .services-page .collab-logos .collab-logo {
+    display: flex !important;
+    flex: 0 1 42% !important;
+    width: 42% !important;
+    min-width: 0 !important;
+    max-width: 42% !important;
+    height: 104px !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+    background: transparent !important;
+  }
+  .services-page .collab-logos .collab-logo img {
+    display: block !important;
+    position: static !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    transform: none !important;
+  }
+  .services-page .collab-logos .collab-times {
+    display: block !important;
+    flex: 0 0 18px !important;
+    width: 18px !important;
+    font-size: 23px !important;
+    line-height: 1 !important;
+    text-align: center !important;
+    margin: 0 !important;
+  }
+  .services-page .collab-contact {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    gap: 8px 10px !important;
+    font-size: 10px !important;
+  }
+}
