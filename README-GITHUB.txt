@@ -35,3 +35,18 @@ WICHTIG
 Bitte alle Dateien und Bilder aus diesem entpackten Ordner in das Stammverzeichnis
 des GitHub-Repositorys hochladen und vorhandene gleichnamige Dateien ersetzen.
 Die Bilddateien müssen zusammen mit HTML, CSS und JavaScript hochgeladen werden.
+
+
+LETZTER HOME-NAVIGATION-FEINSCHLIFF
+- Home, Unsere Leistungen und Kontakt haben jetzt bereits im Normalzustand einen
+  feinen, transparent-roten Rahmen und eine sehr dezente rote Grundfläche.
+- Bei Hover, Tastaturfokus oder Antippen werden Rahmen, Fläche und roter Lichtschein
+  sichtbar intensiver.
+- Die vorhandene zeitversetzte Einblendung der drei Navigationsbuttons bleibt bestehen.
+- Logo, Bühnenbild, Lichtanimationen, Texte und Unterseiten wurden nicht verändert.
+
+Logo-Update: Das vom Betreiber bereitgestellte transparente Flymusic-Logo wird verwendet. Transparente Außenränder wurden beschnitten; das Motiv selbst blieb unverändert. Zusätzliche Logo-Schatten und der Halo hinter dem Logo wurden deaktiviert, damit es ohne weißen/aufgehellten Ausschnittrand in den Bühnenhintergrund übergeht.
+
+
+UPDATE: Instagram-Link im Footer ergänzt.
+Unter „Flymusic auf Social Media“ führt „Instagram“ zum Profil @flymusicgermany. Alle bisherigen Website-Dateien und das transparente Logo bleiben enthalten.
