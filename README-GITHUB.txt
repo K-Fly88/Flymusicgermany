@@ -19,3 +19,19 @@ DATEIEN ERSETZEN:
 6. Nach dem Deployment Safari in einem privaten Tab öffnen oder Website-Daten/Cache neu laden.
 
 Die ZIP enthält die vollständige Website einschließlich aller HTML-Seiten, Styles, Skript- und Bilddateien. Es müssen keine Bilder separat aus einer anderen ZIP ergänzt werden.
+
+
+UPDATE IN DIESER VERSION
+- Impressum: Kontaktadresse info@flymusicgermany.de ergänzt.
+- Impressum: Erklärung zur Verbraucherstreitbeilegung ergänzt:
+  „Wir sind zur Teilnahme an einem Streitbeilegungsverfahren vor einer
+  Verbraucherschlichtungsstelle weder bereit noch verpflichtet.“
+- Startseite: Die drei Navigationslinks Home, Unsere Leistungen und Kontakt
+  blenden sich nacheinander sanft ein, direkt nach dem Logo.
+- Die Animation wird bei aktivierter Systemeinstellung „Bewegung reduzieren“
+  automatisch deaktiviert.
+
+WICHTIG
+Bitte alle Dateien und Bilder aus diesem entpackten Ordner in das Stammverzeichnis
+des GitHub-Repositorys hochladen und vorhandene gleichnamige Dateien ersetzen.
+Die Bilddateien müssen zusammen mit HTML, CSS und JavaScript hochgeladen werden.
