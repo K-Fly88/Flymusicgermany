@@ -635,3 +635,26 @@
     font-size: 10px !important;
   }
 }
+
+
+/* STARTSEITE: Navigation und Footer-Schrift heller und besser lesbar */
+.home-page .home-nav a {
+  color: #ffffff;
+  text-shadow: 0 1px 8px rgba(0,0,0,.65);
+}
+.home-page .home-nav a:hover,
+.home-page .home-nav a.active {
+  color: #ffffff;
+  text-shadow: 0 0 16px rgba(255,105,95,.65), 0 1px 8px rgba(0,0,0,.75);
+}
+.home-page .home-footer {
+  color: #f0ece9;
+  text-shadow: 0 1px 7px rgba(0,0,0,.85);
+}
+.home-page .home-footer a {
+  color: #ffffff;
+  text-shadow: 0 1px 7px rgba(0,0,0,.85);
+}
+.home-page .home-footer a:hover {
+  color: #ff8580;
+}
